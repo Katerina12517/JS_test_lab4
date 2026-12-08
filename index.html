@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота №4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1 id="theme"></h1>
+    <p id="who"></p>
+  </header>
+
+  <main>
+
+    <section id="start" class="card">
+      <h2>Розпочати тест</h2>
+
+      <form id="startForm" novalidate>
+
+        <label>ПІБ (прізвище та ім’я)
+          <input type="text" name="fname" required minlength="3">
+        </label>
+
+        <label>Група (наприклад, ІО-01)
+          <input type="text" name="fgroup" required
+                 pattern=".{2}-\d{2}"
+                 title="Формат групи: дві літери, дефіс, дві цифри (ІО-01)">
+        </label>
+
+        <label>Рівень складності
+          <select name="level" required>
+            <option value="">— оберіть —</option>
+            <option value="easy">Початковий</option>
+            <option value="mid">Середній</option>
+            <option value="hard">Складний</option>
+          </select>
+        </label>
+
+        <button type="submit">Почати</button>
+      </form>
+    </section>
+
+    <form id="quizForm" class="hidden">
+      <div id="questions"></div>
+      <button type="submit">Завершити тест</button>
+    </form>
+
+    <section id="result" class="card hidden"></section>
+
+    <section id="history" class="card"></section>
+
+  </main>
+
+  <footer>ТР-51 Данилюк Катерина</footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

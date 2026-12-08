@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #222;
+  line-height: 1.5;
+}
+
+header {
+  background: #f8c6d0;
+  color: #fff;
+  padding: 18px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+header p {
+  margin: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #666;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #d5dbe8;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+
+.card.ok   { border-color: #2b8a3e; }   
+.card.part { border-color: #e67700; }   
+.card.bad  { border-color: #c92a2a; }   
+
+
+.hidden {
+  display: none !important;
+}
+
+
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+input[type=text],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 140px;
+  font-family: Consolas, monospace;
+}
+
+button {
+  background: #f8c6d0;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font: inherit;
+  cursor: pointer;
+  
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#startForm button,#quizForm button {
+  display: block;
+  margin: 0 auto;
+}
+
+pre {
+  background: #1e2230;
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+pre input {
+  width: 90px;
+  display: inline-block;
+  padding: 2px 6px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.row span {
+  flex: 1;
+  font-weight: bold;
+}
+
+.zone {
+  flex: 1;
+  min-height: 38px;
+  border: 2px dashed #bbb;
+  border-radius: 6px;
+  padding: 3px;
+}
+
+.pool {
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 6px;
+  border: 2px dashed #f8c6d0;
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  background: #e7ecff;
+  border: 1px solid #f8c6d0;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: grab;
+}
+
+.live {
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+.score {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: #f1f3f9;
+  border-radius: 6px;
+}
+
+.big {
+  font-size: 2rem;
+  font-weight: bold;
+}
